@@ -1,0 +1,49 @@
+# Logs
+logs/
+*.log
+
+# Docker volumes
+qdrant_storage/
+assets/deploy/services/vllm/model_cache/
+
+# Node modules
+node_modules/
+.next/
+assets/frontend/.next/
+assets/frontend/node_modules/
+
+# Environment files
+.env
+.env.local
+.env*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Data files (optional - uncomment if you don't want to commit data)
+# starwars_data/
+# *.json
+# *.txt
